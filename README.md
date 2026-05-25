@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Network Attack Detection System
 
 A comprehensive real-time network attack detection and prevention system built with Python, Flask, and MySQL. The system captures live network traffic, analyzes it for threats, and provides automated responses with a complete web-based dashboard.
@@ -389,3 +390,6 @@ This system is designed to help understand:
 **Version:** 1.0.0  
 **Last Updated:** 2024  
 **Status:** Production Ready
+=======
+# Network-Attack-Detection-System
+>>>>>>> b06975f968219fade27761e18f0abb1ad8b38c85
